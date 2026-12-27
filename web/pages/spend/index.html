@@ -1,43 +1,88 @@
 <!-- {"title": "{{Name}}: {{kind}} for iPhone", "description": "{{tagline}} {{Name}} is {{kind}} for iPhone. No bank login and no account. Not released yet.", "path": "/spend/", "hero": true} -->
 <div class="hero">
-<div>
 <p class="status">In development. Not released yet.</p>
 <h1>{{tagline}}</h1>
-<p class="lead">We’re making {{name}}, {{kind}} for iPhone. You type in what you spend. There’s no bank connection and no account.</p>
+<p class="lead">{{Name}} is {{kind}} for iPhone. No bank connection, no account.</p>
 </div>
 <figure class="mockup">
-<div class="phone" aria-hidden="true">
+<div class="stage" aria-hidden="true">
+<svg class="scene" focusable="false"><use href="#scene"/></svg>
+<div class="phone">
 <svg class="phone-hills" focusable="false"><use href="#hills"/></svg>
 <div class="mock-field"><span>Amount</span><strong class="mock-amount">$4.50</strong></div>
 <div class="mock-field"><span>What for</span><strong>Coffee<i class="caret"></i></strong></div>
 <div class="mock-save">Save</div>
 </div>
+<div class="card float float-1"><span>How much?</span><strong>$4.50</strong></div>
+<div class="card float float-2"><span>What for?</span><strong>Coffee</strong></div>
+</div>
 <figcaption>An early sketch of the entry screen: an amount, and what it was for. The design may change.</figcaption>
 </figure>
-</div>
 
-<section aria-labelledby="benefits">
-<h2 id="benefits">Why write it down yourself?</h2>
-<div class="card benefits">
-<div>
-<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg>
-<h3>Fast entry</h3>
-<p>Two fields: how much, and what for. Then you’re done.</p>
-</div>
-<div>
-<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 9.5 12 4.5l8.5 5zM6.5 13v4M17.5 13v4M4 20.5h16M9.75 12.75l4.5 4.5M14.25 12.75l-4.5 4.5"/></svg>
-<h3>No bank login</h3>
+<section class="panel panel-steps" aria-labelledby="how">
+<h2 id="how">Fast entry. Just two fields.</h2>
+<ol class="steps">
+<li class="card">
+<h3>Type the amount</h3>
+<p>Whatever you just spent.</p>
+</li>
+<li class="card">
+<h3>Say what it was for</h3>
+<p>Coffee, bus fare, a birthday present.</p>
+</li>
+<li class="card">
+<h3>Save it</h3>
+<p>That’s the whole entry.</p>
+</li>
+</ol>
+</section>
+
+<div class="pair">
+<section class="panel panel-dark" aria-labelledby="no-bank">
+<svg class="drawing" viewBox="0 0 160 120" aria-hidden="true" focusable="false"><path d="M28 46 80 16l52 30zM42 58v32M67 58v32M93 58v32M118 58v32M26 104h108"/><circle class="badge" cx="126" cy="88" r="21"/><path d="m118 80 16 16M134 80l-16 16"/></svg>
+<h2 id="no-bank">No bank login</h2>
 <p>The app never asks for your bank details, because it doesn’t connect to a bank.</p>
-</div>
-<div>
-<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18h2"/></svg>
-<h3>Your data stays on your phone</h3>
+</section>
+<section class="panel" aria-labelledby="on-phone">
+<svg class="drawing" viewBox="0 0 160 120" aria-hidden="true" focusable="false"><rect x="50" y="8" width="60" height="104" rx="13"/><path d="M74 18h12M62 42h22M94 42h4M62 60h16M94 60h4M62 78h24M94 78h4"/></svg>
+<h2 id="on-phone">Your data stays on your phone</h2>
 <p>There’s no account to create. What you enter is kept on your iPhone.</p>
+</section>
 </div>
+
+<section class="centred" aria-labelledby="privacy-note">
+<h2 id="privacy-note">This site is private too</h2>
+<p>We don’t use analytics, tracking pixels, cookies or third&#8209;party scripts here. The <a href="/spend/privacy/">draft privacy page</a> has the details.</p>
+</section>
+
+<section class="questions" aria-labelledby="questions">
+<h2 id="questions">Questions</h2>
+<div class="card">
+<details>
+<summary>When can I get it?</summary>
+<p>{{Name}} isn’t released yet, and we don’t have a date to share.</p>
+</details>
+<details>
+<summary>Does it connect to my bank?</summary>
+<p>No. You enter your spending yourself.</p>
+</details>
+<details>
+<summary>Do I need an account?</summary>
+<p>No.</p>
+</details>
+<details>
+<summary>Where is my spending kept?</summary>
+<p>On your iPhone. The <a href="/spend/privacy/">draft privacy page</a> has more about this.</p>
+</details>
+<details>
+<summary>What will it cost?</summary>
+<p>We haven’t decided yet.</p>
+</details>
 </div>
 </section>
 
-<section aria-labelledby="privacy-note">
-<h2 id="privacy-note">This site is private too</h2>
-<p>We don’t use analytics, tracking pixels, cookies or third-party scripts here. The <a href="/spend/privacy/">draft privacy page</a> has the details.</p>
+<section class="centred closing" aria-labelledby="closing">
+<h2 id="closing">Keep it to yourself.</h2>
+<p class="lead">{{Name}} isn’t released yet.</p>
 </section>
+<svg class="scene scene-end" aria-hidden="true" focusable="false"><use href="#scene"/></svg>

@@ -35,6 +35,13 @@ Warm off-white, forest green, sage hills, pill buttons and large rounded cards, 
 fonts. Use the variables at the top of `web/static/styles.css` and keep text contrast at
 4.5:1 or better in light and dark. Don't show app features that aren't confirmed.
 
+- Hero pages (`"hero": true`) are centred, with a very bold headline, one short line and the
+  wide hills (`#scene`). Text pages keep the small hills at the top.
+- `/spend` puts one idea in each large rounded panel, then questions and a closing scene.
+- Motion is CSS only, gentle, and off for visitors who prefer reduced motion. All content
+  must be visible without it. No scripts.
+- No reviews, ratings, press logos or download buttons until they are real.
+
 ## Layout
 
 - `src/config.ts`: settings that are safe to publish

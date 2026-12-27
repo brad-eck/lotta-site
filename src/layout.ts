@@ -7,7 +7,7 @@ export interface PageMeta {
   path?: string;
   /** Ask search engines not to list the page. */
   noindex?: boolean;
-  /** Show the full-height hills behind the top of the page. */
+  /** Centred page that draws its own wide scene instead of the hills at the top. */
   hero?: boolean;
 }
 
@@ -45,7 +45,10 @@ export const contactLink = email
   ? `<a href="mailto:${email}">${email}</a>`
   : "[PLACEHOLDER: contact email]";
 
-/** Decorative background. Pages can draw it again with <use href="#hills">. */
+/**
+ * Decorative drawings. "hills" sits behind the top of text pages and inside the phone.
+ * "scene" is the wide version. Pages draw either one with <use href="#hills">.
+ */
 const hills = `<svg class="hills" aria-hidden="true" focusable="false">
 <defs>
 <linearGradient id="fade-1" class="hill-1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="currentColor"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient>
@@ -57,6 +60,11 @@ const hills = `<svg class="hills" aria-hidden="true" focusable="false">
 <circle cx="690" cy="200" r="275" fill="url(#fade-1)"/>
 <path d="M230 275C370 235 440 160 575 160C700 160 760 255 852 300V520H230Z" fill="url(#fade-2)" mask="url(#soft-left)"/>
 <path d="M430 440C570 430 600 297 750 297C795 297 825 308 852 320V690H430Z" fill="url(#fade-3)" mask="url(#soft-left)"/>
+</symbol>
+<symbol id="scene" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMin slice">
+<path d="M0 170C190 50 370 30 560 110C760 195 920 95 1200 50V420H0Z" fill="url(#fade-1)"/>
+<path d="M0 235C180 290 330 150 530 165C770 185 910 300 1200 170V420H0Z" fill="url(#fade-2)"/>
+<path d="M0 320C240 225 420 270 640 300C860 330 1010 235 1200 285V420H0Z" fill="url(#fade-3)"/>
 </symbol>
 </defs>
 <use href="#hills"/>
