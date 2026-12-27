@@ -99,14 +99,15 @@ export function renderPage(meta: PageMeta, body: string): string {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 ${head.join("\n")}
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body${meta.hero ? ' class="has-hero"' : ""}>
 ${hills}
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header wrap">
-<a class="site-name" href="/">${appName}</a>
+<a class="site-name" href="/"><img src="/icon.png" alt="" width="36" height="36">${appName}</a>
 </header>
 <main id="main" class="wrap" tabindex="-1">
 ${body.trim()}

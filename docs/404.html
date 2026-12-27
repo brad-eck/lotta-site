@@ -12,7 +12,8 @@
 <meta property="og:title" content="Page not found | Lotta">
 <meta property="og:description" content="This page does not exist.">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="/lotta-site/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/lotta-site/favicon.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/lotta-site/apple-touch-icon.png">
 <style>
 /* Warm off-white, forest green and sage, after the app mockup. */
 :root {
@@ -144,7 +145,9 @@ a { color: var(--accent); text-underline-offset: 0.2em; }
 
 .site-header { padding-block: 1rem; }
 .site-name {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
   padding-block: 0.5rem;
   color: var(--text);
   font-weight: 700;
@@ -194,6 +197,10 @@ a { color: var(--accent); text-underline-offset: 0.2em; }
 
 .hero { text-align: center; }
 .hero h1 { font-size: clamp(2.5rem, 8.5vw, 5rem); font-weight: 800; line-height: 1.02; letter-spacing: -0.04em; }
+.app-icon { display: block; margin: 0 auto 1.5rem; }
+/* Shadows follow the icon's rounded shape, so the pale tile stands out on the pale page. */
+.app-icon { filter: drop-shadow(0 0 1px rgb(40 50 42 / 0.45)) drop-shadow(0 0.5rem 1rem rgb(40 50 42 / 0.18)); }
+.site-name img { filter: drop-shadow(0 0 1px rgb(40 50 42 / 0.45)); }
 .hero p { margin-inline: auto; text-wrap: balance; }
 .hero .status { margin-bottom: 1.5rem; padding-inline: 0.75rem; font-size: 0.9375rem; }
 
@@ -362,7 +369,7 @@ details p { padding-bottom: 1.25rem; margin: 0; }
 </svg>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header wrap">
-<a class="site-name" href="/lotta-site/">Lotta</a>
+<a class="site-name" href="/lotta-site/"><img src="/lotta-site/icon.png" alt="" width="36" height="36">Lotta</a>
 </header>
 <main id="main" class="wrap" tabindex="-1">
 <div class="hero">

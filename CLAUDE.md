@@ -40,6 +40,9 @@ fonts. Use the variables at the top of `web/static/styles.css` and keep text con
 - `/spend` puts one idea in each large rounded panel, then questions and a closing scene.
 - Motion is CSS only, gentle, and off for visitors who prefer reduced motion. All content
   must be visible without it. No scripts.
+- The app icon is `lotta-icon.png` in the root (not published). `icon.png`, `favicon.png`,
+  `apple-touch-icon.png` and `social.png` in `web/static/` are made from it, so update them
+  together.
 - No reviews, ratings, press logos or download buttons until they are real.
 
 ## Layout
