@@ -1,89 +1,41 @@
-<!-- {"title": "{{Name}}: {{kind}} for iPhone", "description": "{{tagline}} {{Name}} is {{kind}} for iPhone. No bank login and no account. Not released yet.", "path": "/spend/", "hero": true} -->
-<div class="hero">
-<p class="status">In development. Not released yet.</p>
+<!-- {"title": "{{Name}}: {{kind}} for iPhone", "description": "{{tagline}} {{Name}} is {{kind}} for iPhone. No bank login and no account. Not released yet.", "path": "/spend/"} -->
+<div class="intro">
+<div>
 <h1>{{tagline}}</h1>
-<p class="lead">{{Name}} is {{kind}} for iPhone. No bank connection, no account.</p>
+<p class="lead">{{Name}} is {{kind}} for iPhone. You enter each purchase yourself, so there’s no bank to connect and no account to create.</p>
+<p class="status">In development. Not released yet.</p>
 </div>
 <figure class="mockup">
-<div class="stage" aria-hidden="true">
-<svg class="scene" focusable="false"><use href="#scene"/></svg>
-<div class="phone">
-<svg class="phone-hills" focusable="false"><use href="#hills"/></svg>
-<div class="mock-field"><span>Amount</span><strong class="mock-amount">$4.50</strong></div>
-<div class="mock-field"><span>What for</span><strong>Coffee<i class="caret"></i></strong></div>
-<div class="mock-save">Save</div>
+<div class="phone" aria-hidden="true">
+<div class="phone-status"><span>9:41</span><svg viewBox="0 0 26 12" focusable="false"><rect x="0.5" y="0.5" width="22" height="11" rx="3.5"/><path d="M25 4v4"/><rect class="charge" x="2.5" y="2.5" width="18" height="7" rx="2"/></svg></div>
+<div class="phone-bar"><b>New entry</b><span>Save</span></div>
+<div class="entry"><span>Amount</span><strong class="amount">$4.50<i class="caret"></i></strong></div>
+<div class="entry"><span>What for</span><strong>Coffee</strong></div>
+<div class="keys"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>.</span><span>0</span><span><svg viewBox="0 0 24 24" focusable="false"><path d="M9 5h11v14H9l-6-7zM12 9.5l5 5M17 9.5l-5 5"/></svg></span></div>
 </div>
-<div class="card float float-1"><span>How much?</span><strong>$4.50</strong></div>
-<div class="card float float-2"><span>What for?</span><strong>Coffee</strong></div>
-</div>
-<figcaption>An early sketch of the entry screen: an amount, and what it was for. The design may change.</figcaption>
+<figcaption>Early sketch of the entry screen. The design may change.</figcaption>
 </figure>
-
-<section class="panel panel-steps" aria-labelledby="how">
-<h2 id="how">Fast entry. Just two fields.</h2>
-<ol class="steps">
-<li class="card">
-<h3>Type the amount</h3>
-<p>Whatever you just spent.</p>
-</li>
-<li class="card">
-<h3>Say what it was for</h3>
-<p>Coffee, bus fare, a birthday present.</p>
-</li>
-<li class="card">
-<h3>Save it</h3>
-<p>That’s the whole entry.</p>
-</li>
-</ol>
-</section>
-
-<div class="pair">
-<section class="panel panel-dark" aria-labelledby="no-bank">
-<svg class="drawing" viewBox="0 0 160 120" aria-hidden="true" focusable="false"><path d="M28 46 80 16l52 30zM42 58v32M67 58v32M93 58v32M118 58v32M26 104h108"/><circle class="badge" cx="126" cy="88" r="21"/><path d="m118 80 16 16M134 80l-16 16"/></svg>
-<h2 id="no-bank">No bank login</h2>
-<p>The app never asks for your bank details, because it doesn’t connect to a bank.</p>
-</section>
-<section class="panel" aria-labelledby="on-phone">
-<svg class="drawing" viewBox="0 0 160 120" aria-hidden="true" focusable="false"><rect x="50" y="8" width="60" height="104" rx="13"/><path d="M74 18h12M62 42h22M94 42h4M62 60h16M94 60h4M62 78h24M94 78h4"/></svg>
-<h2 id="on-phone">Your data stays on your phone</h2>
-<p>There’s no account to create. What you enter is kept on your iPhone.</p>
-</section>
 </div>
 
-<section class="centred" aria-labelledby="privacy-note">
-<h2 id="privacy-note">This site is private too</h2>
-<p>We don’t use analytics, tracking pixels, cookies or third&#8209;party scripts here. The <a href="/spend/privacy/">draft privacy page</a> has the details.</p>
+<div class="rows">
+<section>
+<h2>Two fields</h2>
+<p>Type the amount, say what it was for, and save. There’s nothing else to fill in.</p>
 </section>
-
-<section class="questions" aria-labelledby="questions">
-<h2 id="questions">Questions</h2>
-<div class="card">
-<details>
-<summary>When can I get it?</summary>
-<p>{{Name}} isn’t released yet, and we don’t have a date to share.</p>
-</details>
-<details>
-<summary>Does it connect to my bank?</summary>
-<p>No. You enter your spending yourself.</p>
-</details>
-<details>
-<summary>Do I need an account?</summary>
-<p>No.</p>
-</details>
-<details>
-<summary>Where is my spending kept?</summary>
-<p>On your iPhone. The <a href="/spend/privacy/">draft privacy page</a> has more about this.</p>
-</details>
-<details>
-<summary>What will it cost?</summary>
-<p>We haven’t decided yet.</p>
-</details>
+<section>
+<h2>No bank login</h2>
+<p>{{Name}} doesn’t connect to your bank, so it never asks for your bank details.</p>
+</section>
+<section>
+<h2>Kept on your phone</h2>
+<p>What you enter stays on your iPhone. The <a href="/spend/privacy/">draft privacy page</a> has more about this.</p>
+</section>
+<section>
+<h2>Release and price</h2>
+<p>We don’t have a release date yet, and we haven’t decided what {{name}} will cost.</p>
+</section>
+<section>
+<h2>This website</h2>
+<p>No analytics, tracking pixels, cookies or third&#8209;party scripts.</p>
+</section>
 </div>
-</section>
-
-<section class="centred closing" aria-labelledby="closing">
-<img class="app-icon" src="/icon.png" alt="" width="112" height="112">
-<h2 id="closing">Keep it to yourself.</h2>
-<p class="lead">{{Name}} isn’t released yet.</p>
-</section>
-<svg class="scene scene-end" aria-hidden="true" focusable="false"><use href="#scene"/></svg>

@@ -31,19 +31,18 @@ These are promises to visitors. Do not weaken them without the owner's explicit 
 
 ## Visual style
 
-Warm off-white, forest green, sage hills, pill buttons and large rounded cards, with system
-fonts. Use the variables at the top of `web/static/styles.css` and keep text contrast at
-4.5:1 or better in light and dark. Don't show app features that aren't confirmed.
+Plain and product-first, like an established app's site. System fonts, a white page (near
+black in dark mode), thin rules, left-aligned text and one green accent. Use the variables at
+the top of `web/static/styles.css` and keep text contrast at 4.5:1 or better.
 
-- Hero pages (`"hero": true`) are centred, with a very bold headline, one short line and the
-  wide hills (`#scene`). Text pages keep the small hills at the top.
-- `/spend` puts one idea in each large rounded panel, then questions and a closing scene.
-- Motion is CSS only, gentle, and off for visitors who prefer reduced motion. All content
-  must be visible without it. No scripts.
-- The app icon is `lotta-icon.png` in the root (not published). `icon.png`, `favicon.png`,
-  `apple-touch-icon.png` and `social.png` in `web/static/` are made from it, so update them
-  together.
-- No reviews, ratings, press logos or download buttons until they are real.
+- Avoid: gradients, decorative scenes, pill labels, floating cards, soft shadows, numbered
+  feature cards, scroll animation, centred slogans, and saying the same thing twice.
+- Copy is short and factual. No slogans in matched halves.
+- The phone drawing is a stand-in. Replace it with a real screenshot when there is one.
+- Don't show app features that aren't confirmed. No reviews, ratings, press logos or
+  download buttons until they are real.
+- The app icon original is not in this repo; ask the owner for it. `icon.png`,
+  `favicon.png`, `apple-touch-icon.png` and `social.png` in `web/static/` are made from it.
 
 ## Layout
 

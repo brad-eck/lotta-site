@@ -5,7 +5,7 @@ export const config = {
     name: "Lotta",
     // What the app is, as it reads after the name: "Lotta, a private spending tracker".
     kind: "a private spending tracker",
-    tagline: "Write down what you spend. Keep it to yourself.",
+    tagline: "Write down what you spend.",
   },
   // The site's full address, such as "https://example.com", with no slash at the end.
   // While it is empty, pages leave out the tags that need it, including the preview image.
