@@ -7,6 +7,8 @@ export interface PageMeta {
   path?: string;
   /** Ask search engines not to list the page. */
   noindex?: boolean;
+  /** Use the full page width. Other pages get a narrow reading column. */
+  landing?: boolean;
 }
 
 export function escapeHtml(text: string): string {
@@ -78,23 +80,38 @@ ${head.join("\n")}
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header wrap">
-<a class="site-name" href="/"><img src="/icon.png" alt="" width="32" height="32">${appName}</a>
+<header class="site-header">
+<div class="wrap">
+<a class="site-name" href="/"><img src="/icon.png" alt="" width="40" height="40">${appName}</a>
 <nav aria-label="Main">
 <a href="/spend/privacy/">Privacy</a>
 <a href="/spend/support/">Support</a>
+<a class="button" href="/#how">How it works</a>
 </nav>
+</div>
 </header>
-<main id="main" class="wrap" tabindex="-1">
+<main id="main" class="wrap${meta.landing ? "" : " reading"}" tabindex="-1">
 ${body.trim()}
 </main>
-<footer class="site-footer wrap">
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-about">
+<img src="/icon.png" alt="" width="48" height="48">
+<p>${appName} is ${escapeHtml(config.app.kind)} for iPhone. It isn’t released yet.</p>
+</div>
 <nav aria-label="Footer">
-<a href="/spend/">The app</a>
+<div>
+<p>App</p>
+<a href="/">The app</a>
+<a href="/spend/support/">Support</a>${email ? `\n${contactLink}` : ""}
+</div>
+<div>
+<p>Legal</p>
 <a href="/spend/privacy/">Privacy</a>
 <a href="/spend/terms/">Terms</a>
-<a href="/spend/support/">Support</a>
-</nav>${email ? `\n${contactLink}` : ""}
+</div>
+</nav>
+</div>
 </footer>
 </body>
 </html>

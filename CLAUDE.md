@@ -1,6 +1,6 @@
 # Lotta site
 
-A small static site about Lotta, an unreleased iPhone app: a landing page plus privacy,
+A small static site about Lotta, an unreleased iPhone app: a landing page at `/` plus privacy,
 terms and support pages. Plain HTML and CSS, with a small TypeScript build script.
 
 **Current stage:** published on GitHub Pages for development. It will move to Cloudflare
@@ -31,18 +31,22 @@ These are promises to visitors. Do not weaken them without the owner's explicit 
 
 ## Visual style
 
-Plain and product-first, like an established app's site. System fonts, a white page (near
-black in dark mode), thin rules, left-aligned text and one green accent. Use the variables at
-the top of `web/static/styles.css` and keep text contrast at 4.5:1 or better.
+Friendly and product-first, with a structure inspired by Rocket Money's site. Never copy its
+text, images or brand. System fonts, a white page (near black in dark mode), large rounded
+panels tinted pale green, pill buttons and a dark green footer. The greens come from the logo.
+Use the variables at the top of `web/static/styles.css` and keep text contrast at 4.5:1 or better.
 
-- Avoid: gradients, decorative scenes, pill labels, floating cards, soft shadows, numbered
-  feature cards, scroll animation, centred slogans, and saying the same thing twice.
+- The landing page is a split hero, alternating picture and text rows, a two-column panel and
+  a short grid. Other pages are a narrow reading column.
+- Soft shadows and rounded cards are fine. Avoid scroll animation, numbered feature cards,
+  decorative gradients and saying the same thing twice.
 - Copy is short and factual. No slogans in matched halves.
 - The phone drawing is a stand-in. Replace it with a real screenshot when there is one.
 - Don't show app features that aren't confirmed. No reviews, ratings, press logos or
   download buttons until they are real.
-- The app icon original is not in this repo; ask the owner for it. `icon.png`,
-  `favicon.png`, `apple-touch-icon.png` and `social.png` in `web/static/` are made from it.
+- `logo.png` in the repo root is the original logo. `icon.png`, `favicon.png`,
+  `apple-touch-icon.png` and `social.png` in `web/static/` are made from it: the green mark is
+  cut out and centred on a flat cream tile. The root file is not published.
 
 ## Layout
 
