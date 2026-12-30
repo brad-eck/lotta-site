@@ -28,9 +28,15 @@ These are promises to visitors. Do not weaken them without the owner's explicit 
 - `web/static/social.png` contains the app name, so redraw it if the name changes.
 - The site reads as finished. The app is "Coming soon to iPhone": don't imply it can be
   downloaded until it can.
-- Facts confirmed by the owner: entries stay on the phone, nothing is sent to us, no iCloud
-  sync, entering purchases is free, and Pro is an Apple in-app purchase. Pro's features are not
-  confirmed, so don't list any.
+- The app's code is in `../centloft`, and it is the source of truth for features and privacy
+  claims. Read it for context; never change it from here. It still calls itself Chickadee or
+  Centloft, but the public name is Lotta.
+- Free: expenses, income, suggested categories, monthly history, CSV export, backup and restore.
+  Pro, sold at launch as an Apple in-app purchase: receipt scanning, custom categories, income
+  allocation, analytics. Don't advertise what isn't built (budgets, recurring entries, custom
+  rules, sync, Android, Face ID lock).
+- Backups made in the app aren't encrypted, and an iPhone backup can't be opened on a different
+  iPhone. Never tell people an iPhone backup is enough.
 - Do not invent legal claims or facts. Ask the owner. Change the date on the privacy or terms
   page whenever its meaning changes.
 - Pages must work on a phone, in dark mode, by keyboard, and with JavaScript off.
@@ -42,12 +48,13 @@ text, images or brand. System fonts, a white page (near black in dark mode), lar
 panels tinted pale green, pill buttons and a dark green footer. The greens come from the logo.
 Use the variables at the top of `web/static/styles.css` and keep text contrast at 4.5:1 or better.
 
-- The landing page is a split hero, alternating picture and text rows, a two-column panel and
-  a short grid. Other pages are a narrow reading column.
+- The landing page is a split hero, alternating picture and text rows, a Free and Pro
+  panel with prices, and a short grid. Other pages are a narrow reading column.
 - Soft shadows and rounded cards are fine. Avoid scroll animation, numbered feature cards,
   decorative gradients and saying the same thing twice.
 - Copy is short and factual. No slogans in matched halves.
-- The phone drawing is a stand-in. Replace it with a real screenshot when there is one.
+- The app drawings follow the real screens, in Lotta green. Sample figures must add up. Replace
+  them with real screenshots once the app has its new name and colors.
 - Don't show app features that aren't confirmed. No reviews, ratings, press logos or
   download buttons until they are real.
 - `logo.png` in the repo root is the original logo. `icon.png`, `favicon.png`,

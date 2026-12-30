@@ -24,7 +24,9 @@ If the app name changes, redraw `web/static/social.png` too, because the name is
 - Set `contactEmail` and add `{{contactLink}}` to the support page. Apple requires a way to
   reach you.
 - Add your legal name to the privacy and terms pages, and have both reviewed.
-- List what Pro includes, and check that the prices match App Store Connect.
+- In the app (`../centloft`): change the name, icon and colors to Lotta's, and build the Pro
+  purchase and locks. Today every Pro feature is unlocked.
+- Check that the Pro features and prices here match the app and App Store Connect.
 - Change `status` in `src/config.ts` and link to the App Store.
 
 ## Publish on GitHub Pages
