@@ -39,13 +39,15 @@ These are promises to visitors. Do not weaken them without the owner's explicit 
   iPhone. Never tell people an iPhone backup is enough.
 - Do not invent legal claims or facts. Ask the owner. Change the date on the privacy or terms
   page whenever its meaning changes.
-- Pages must work on a phone, in dark mode, by keyboard, and with JavaScript off.
+- Pages must work on a phone, by keyboard, and with JavaScript off. The site is always light,
+  even on devices set to dark mode.
 
 ## Visual style
 
 Friendly and product-first, with a structure inspired by Rocket Money's site. Never copy its
-text, images or brand. System fonts, a white page (near black in dark mode), large rounded
-panels tinted pale green, pill buttons and a dark green footer. The greens come from the logo.
+text, images or brand. Light and fresh: system fonts, a white page, large rounded panels and a
+footer in very pale green, mint picture tiles and mid-green pill buttons. Keep dark green for text
+and the logo; don't use it for large areas. The greens come from the logo.
 Use the variables at the top of `web/static/styles.css` and keep text contrast at 4.5:1 or better.
 
 - The landing page is a split hero, alternating picture and text rows, a Free and Pro
