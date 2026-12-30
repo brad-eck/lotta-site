@@ -5,7 +5,8 @@ export const config = {
     name: "Lotta",
     // What the app is, as it reads after the name: "Lotta, a private spending tracker".
     kind: "a private spending tracker",
-    tagline: "Write down what you spend.",
+    // The home page headline. social.png shows it too, so redraw that if this changes.
+    tagline: "Nobody taught you how to manage money.",
     // Shown wherever the site says when people can get the app. No full stop.
     status: "Coming soon to iPhone",
     // US prices for the Pro upgrade.

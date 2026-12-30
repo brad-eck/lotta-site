@@ -66,7 +66,7 @@ export function renderPage(meta: PageMeta, body: string): string {
     `<meta property="og:title" content="${title}">`,
     `<meta property="og:description" content="${description}">`,
     siteUrl ? `<meta property="og:image" content="${siteUrl}/social.png">` : "",
-    siteUrl ? `<meta property="og:image:alt" content="The app icon and the words: Write down what you spend">` : "",
+    siteUrl ? `<meta property="og:image:alt" content="The app icon and the words: Nobody taught you how to manage money">` : "",
     url ? `<meta property="og:url" content="${url}">` : "",
     `<meta name="twitter:card" content="${siteUrl ? "summary_large_image" : "summary"}">`,
   ].filter(Boolean);

@@ -15,7 +15,7 @@ You need Node.js 22.19 or later. Run `npm install` once.
 The status line and prices are in `src/config.ts` too. `siteUrl` and `contactEmail` are empty
 for now, so link previews have no image and the site shows no contact address.
 
-If the app name changes, redraw `web/static/social.png` too, because the name is in the image.
+If the app name or tagline changes, redraw `web/static/social.png` too, because both are in the image.
 
 `npm run dev` builds the site and serves it on your computer.
 

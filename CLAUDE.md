@@ -25,7 +25,7 @@ These are promises to visitors. Do not weaken them without the owner's explicit 
   `{{priceMonthly}}`, `{{priceYearly}}` and `{{priceOnce}}`.
 - `contactEmail` is empty, so no page offers a way to write to us. `{{contactLink}}` works once
   it is set. `siteUrl` is also empty until there is a domain; do not guess either one.
-- `web/static/social.png` contains the app name, so redraw it if the name changes.
+- `web/static/social.png` contains the app name and tagline, so redraw it if either changes.
 - The site reads as finished. The app is "Coming soon to iPhone": don't imply it can be
   downloaded until it can.
 - The app's code is in `../centloft`, and it is the source of truth for features and privacy
@@ -52,14 +52,18 @@ Use the variables at the top of `web/static/styles.css` and keep text contrast a
   panel with prices, and a short grid. Other pages are a narrow reading column.
 - Soft shadows and rounded cards are fine. Avoid scroll animation, numbered feature cards,
   decorative gradients and saying the same thing twice.
-- Copy is short and factual. No slogans in matched halves.
+- **Voice, home page only:** blunt about the problem and on the reader's side ("Nobody taught
+  you how to manage money"). Aim at missing education and unnoticed spending, never at the
+  reader. Keep it short. No made-up statistics, no promise that people will save money or reach
+  a goal, and no suggestion that the app teaches finance or gives advice.
+- Privacy, terms, support and 404 copy is plain and factual.
 - The app drawings follow the real screens, in Lotta green. Sample figures must add up. Replace
   them with real screenshots once the app has its new name and colors.
 - Don't show app features that aren't confirmed. No reviews, ratings, press logos or
   download buttons until they are real.
-- `logo.png` in the repo root is the original logo. `icon.png`, `favicon.png`,
+- The original `logo.png` is not in this repo; ask the owner for it. `icon.png`, `favicon.png`,
   `apple-touch-icon.png` and `social.png` in `web/static/` are made from it: the green mark is
-  cut out and centred on a flat cream tile. The root file is not published.
+  cut out and centred on a flat cream tile.
 
 ## Layout
 
