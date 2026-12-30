@@ -1,6 +1,6 @@
 # Lotta site
 
-Static pages for Lotta, an unreleased iPhone app. There is no server
+Static pages for Lotta, an iPhone app that is coming soon. There is no server
 code, database, form or email sending.
 
 ## Change something
@@ -12,12 +12,20 @@ You need Node.js 22.19 or later. Run `npm install` once.
 2. Run `npm run build`. This rewrites `docs/`, so don't edit that folder by hand.
 3. Commit your change together with `docs/`.
 
-`siteUrl` and `contactEmail` are empty for now. Until you set them, pages show
-`[PLACEHOLDER: contact email]` and link previews have no image.
+The status line and prices are in `src/config.ts` too. `siteUrl` and `contactEmail` are empty
+for now, so link previews have no image and the site shows no contact address.
 
 If the app name changes, redraw `web/static/social.png` too, because the name is in the image.
 
 `npm run dev` builds the site and serves it on your computer.
+
+## Before the app launches
+
+- Set `contactEmail` and add `{{contactLink}}` to the support page. Apple requires a way to
+  reach you.
+- Add your legal name to the privacy and terms pages, and have both reviewed.
+- List what Pro includes, and check that the prices match App Store Connect.
+- Change `status` in `src/config.ts` and link to the App Store.
 
 ## Publish on GitHub Pages
 
@@ -37,10 +45,10 @@ GitHub Pages ignores them. Before the first deploy:
    Deploying replaces that site, so check whether an app or App Store listing still links
    to those pages.
 2. **Set `siteUrl` and `contactEmail`** in `src/config.ts`, and send a test message to the
-   address first. The support and privacy pages rely on it. In December 2026 oopslater.com
+   address first. In December 2026 oopslater.com
    had no mail (MX) records. If you use another domain, change it in `wrangler.jsonc` too.
-3. **Fill in every `[PLACEHOLDER]`** in the privacy and terms pages. Then remove their
-   "Draft" label, the notice below it and `"noindex": true`.
+3. **Update "This website" on the privacy page,** which says GitHub hosts the site. Describe
+   what Cloudflare handles instead, and change the date.
 4. **Set `basePath` to `"/"`** in `src/config.ts` and run `npm run build`.
 5. **Check these Cloudflare dashboard settings are off,** because they can add scripts or
    cookies to pages: Web Analytics, Email Address Obfuscation and Bot Fight Mode.

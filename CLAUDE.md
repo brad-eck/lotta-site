@@ -1,6 +1,6 @@
 # Lotta site
 
-A small static site about Lotta, an unreleased iPhone app: a landing page at `/` plus privacy,
+A small static site about Lotta, an iPhone app that is coming soon: a landing page at `/` plus privacy,
 terms and support pages. Plain HTML and CSS, with a small TypeScript build script.
 
 **Current stage:** published on GitHub Pages for development. It will move to Cloudflare
@@ -21,12 +21,18 @@ These are promises to visitors. Do not weaken them without the owner's explicit 
 - The app and the site are called Lotta. Name, tagline and addresses come only from
   `src/config.ts`. In pages use `{{name}}` mid-sentence, `{{Name}}` at the start of one,
   and `{{kind}}` for what the app is ("a private spending tracker").
-- Use `{{contactLink}}` for the contact email. It shows a placeholder until the owner sets
-  `contactEmail`. `siteUrl` is also empty until there is a domain; do not guess either one.
+- The status line and Pro prices also live in `src/config.ts`: use `{{status}}`,
+  `{{priceMonthly}}`, `{{priceYearly}}` and `{{priceOnce}}`.
+- `contactEmail` is empty, so no page offers a way to write to us. `{{contactLink}}` works once
+  it is set. `siteUrl` is also empty until there is a domain; do not guess either one.
 - `web/static/social.png` contains the app name, so redraw it if the name changes.
-- Say clearly that the app is not released yet.
-- Privacy and terms are drafts with a visible "Draft" label. Do not invent legal claims
-  or facts: write `[PLACEHOLDER]` where the owner must supply wording.
+- The site reads as finished. The app is "Coming soon to iPhone": don't imply it can be
+  downloaded until it can.
+- Facts confirmed by the owner: entries stay on the phone, nothing is sent to us, no iCloud
+  sync, entering purchases is free, and Pro is an Apple in-app purchase. Pro's features are not
+  confirmed, so don't list any.
+- Do not invent legal claims or facts. Ask the owner. Change the date on the privacy or terms
+  page whenever its meaning changes.
 - Pages must work on a phone, in dark mode, by keyboard, and with JavaScript off.
 
 ## Visual style

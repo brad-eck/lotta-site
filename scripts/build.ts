@@ -28,6 +28,10 @@ for (const file of files) {
   meta.title = fill(meta.title);
   meta.description = fill(meta.description);
 
+  if (!contactLink && source.includes("{{contactLink}}")) {
+    throw new Error(`${file}: set contactEmail in src/config.ts to use {{contactLink}}`);
+  }
+
   // Config values are plain text, so escape them. {{contactLink}} is already HTML.
   const body = source.slice(match[0].length).replace(/\{\{.*?\}\}/g, (tag) =>
     tag === "{{contactLink}}" ? contactLink : escapeHtml(fill(tag)),

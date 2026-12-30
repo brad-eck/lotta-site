@@ -27,6 +27,10 @@ const values: Record<string, string> = {
   Name: capitalize(config.app.name),
   kind: config.app.kind,
   tagline: config.app.tagline,
+  status: config.app.status,
+  priceMonthly: config.app.prices.monthly,
+  priceYearly: config.app.prices.yearly,
+  priceOnce: config.app.prices.once,
 };
 
 /** Replace {{key}} with a config value. An unknown key is an error. */
@@ -40,10 +44,10 @@ export function fill(template: string): string {
 
 const email = escapeHtml(config.contactEmail);
 
-/** HTML for {{contactLink}}: an email link, or a placeholder until an address is set. */
+/** HTML for {{contactLink}}: an email link, or empty until an address is set. */
 export const contactLink = email
   ? `<a href="mailto:${email}">${email}</a>`
-  : "[PLACEHOLDER: contact email]";
+  : "";
 
 /** Wrap page HTML in the shared layout. */
 export function renderPage(meta: PageMeta, body: string): string {
@@ -97,7 +101,7 @@ ${body.trim()}
 <div class="wrap">
 <div class="footer-about">
 <img src="/icon.png" alt="" width="48" height="48">
-<p>${appName} is ${escapeHtml(config.app.kind)} for iPhone. It isn’t released yet.</p>
+<p>${appName} is ${escapeHtml(config.app.kind)}. ${escapeHtml(config.app.status)}.</p>
 </div>
 <nav aria-label="Footer">
 <div>
